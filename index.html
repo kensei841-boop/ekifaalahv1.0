@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ms" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>E-Kifaalah — Employee &amp; Family Data Management Portal</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <!-- Google Identity Services (OAuth 2.0) -->
+  <script src="https://accounts.google.com/gsi/client" async defer></script>
+  <!-- SheetJS untuk eksport Excel (.xlsx) sebenar -->
+  <script src="https://cdn.sheetjs.com/xlsx-0.20.3/package/dist/xlsx.full.min.js" defer></script>
+  <!-- QR Code Generator untuk paparan & muat turun PNG/PDF -->
+  <script src="https://cdn.jsdelivr.net/npm/qrcode-generator@1.4.4/qrcode.min.js" defer></script>
+</head>
+<body>
+  <div id="app">
+    <div class="boot-splash">
+      <div class="boot-card">
+        <div class="boot-logo-ring">
+          <span class="ms-icon">shield_person</span>
+        </div>
+        <div class="boot-title">E-Kifaalah Portal</div>
+        <div class="boot-sub">Menyediakan ruang kerja anda...</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Container -->
+  <div id="toast-root" class="toast-root" aria-live="polite"></div>
+
+  <!-- Modal & Drawer Root -->
+  <div id="modal-root"></div>
+  <div id="drawer-root"></div>
+
+  <script src="js/config.js"></script>
+  <script src="js/ic-utils.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/export.js"></script>
+  <script src="js/views-auth-form.js"></script>
+  <script src="js/views-dashboard.js"></script>
+  <script src="js/views-admin.js"></script>
+  <script src="js/views-crm.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
